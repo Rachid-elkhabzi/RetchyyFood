@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 
+    - primary meta tags
+  -->
+    <title> Retchyy- Amazing & Delicious Food</title>
+    <meta name="title" content="Retchyy - Amazing & Delicious Food" />
+    <meta
+      name="description"
+      content="This is a Restaurant html template made by codewithsadee"
+    />
+
+    <!-- 
+    - favicon
+  -->
+    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" />
+
+    <!-- 
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- 
+    - custom css link
+  -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!-- 
+    - preload images
+  -->
+    <link rel="preload" as="image" href="./assets/images/hero-slider-1.jpg" />
+    <link rel="preload" as="image" href="./assets/images/hero-slider-2.jpg" />
+    <link rel="preload" as="image" href="./assets/images/hero-slider-3.jpg" />
+  </head>
+
+  <body id="top">
+    <!-- 
+    - #PRELOADER
+  -->
+
+    <div class="preload" data-preaload>
+      <div class="circle"></div>
+      <p class="text">Retchyy</p>
+    </div>
+
+    <!-- 
+    - #TOP BAR
+  -->
+
+    <div class="topbar">
+      <div class="container">
+        <address class="topbar-item">
+          <div class="icon">
+            <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+          </div>
+
+          <span class="span"> Restaurant St, Delicious City, Paris ,FR </span>
+        </address>
+
+        <div class="separator"></div>
+
+        <div class="topbar-item item-2">
+          <div class="icon">
+            <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+          </div>
+
+          <span class="span">Daily : 8.00 am to 10.00 pm</span>
+        </div>
+
+        <a href="tel:+11234567890" class="topbar-item link">
+          <div class="icon">
+            <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+          </div>
+
+          <span class="span">+33 74 42 48 36 8</span>
+        </a>
+
+        <div class="separator"></div>
+
+        <a href="mailto:mooneeanrichie@gmail.com" class="topbar-item link">
+          <div class="icon">
+            <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+          </div>
+
+          <span class="span">mooneeanrichie@gmail.com</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 
+    - #HEADER
+  -->
+
+    <header class="header" data-header>
+      <div class="container">
+        <a href="#" class="logo">
+          <img
+            width="100"
+            height="50"
+            alt="Retchyy - Home"
+                 src="./assets/images/logo.png"
+          />
+        </a>
+
+        <nav class="navbar" data-navbar>
+          <button class="close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+
+          <a href="#home" class="logo">
+            <img
+              src="./assets/images/logo.png"
+              width="160"
+              height="50"
+              alt="Retchyy - Home"
+            />
+          </a>
+
+          <ul class="navbar-list">
+            <li class="navbar-item">
+              <a href="#home" class="navbar-link hover-underline active">
+                <div class="separator"></div>
+
+                <span class="span">Accueil</span>
+              </a>
+            </li>
+
+            <li class="navbar-item">
+              <a href="#menu" class="navbar-link hover-underline">
+                <div class="separator"></div>
+
+                <span class="span">Plats</span>
+              </a>
+            </li>
+
+            <li class="navbar-item">
+              <a href="#about" class="navbar-link hover-underline">
+                <div class="separator"></div>
+
+                <span class="span">À propos de nous</span>
+              </a>
+            </li>
+
+        
+
+            <li class="navbar-item">
+              <a href="#" class="navbar-link hover-underline">
+                <div class="separator"></div>
+
+                <span class="span">Contact</span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="text-center">
+            <p class="headline-1 navbar-title">Visitez-nous</p>
+
+            <address class="body-4">
+              Restaurant St, Delicious City, <br />
+              Paris , FR
+            </address>
+
+            <p class="body-4 navbar-text">Open: 9.30 am - 2.30pm</p>
+
+            <a
+              href="mailto:mooneeanrichie@gmail.comm"
+              class="body-4 sidebar-link"
+              >mooneeanrichie@gmail.comm</a
+            >
+
+            <div class="separator"></div>
+
+            <p class="contact-label">Demande de réservation</p>
+
+            <a
+              href="tel:+33744248368"
+              class="body-1 contact-number hover-underline"
+            >
+              +33 74 42 48 36 8
+            </a>
+          </div>
+        </nav>
+
+        <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+          <span class="line line-1"></span>
+          <span class="line line-2"></span>
+          <span class="line line-3"></span>
+        </button>
+
+        <div class="overlay" data-nav-toggler data-overlay></div>
+      </div>
+    </header>
+
+    <main>
+      <article>
+        <!-- 
+        - #HERO
+      -->
+
+        <section class="hero text-center" aria-label="home" id="home">
+          <ul class="hero-slider" data-hero-slider>
+            <li class="slider-item active" data-hero-slider-item>
+              <div class="slider-bg">
+                <img
+                  src="./assets/images/hero-slider-1.jpg"
+                  width="1880"
+                  height="950"
+                  alt=""
+                  class="img-cover"
+                />
+              </div>
+
+              <p class="label-2 section-subtitle slider-reveal">
+                Traditionnel et Hygiène
+              </p>
+
+              <h1 class="display-1 hero-title slider-reveal">
+                Pour l'amour de <br />
+                la nourriture délicieuse
+              </h1>
+
+              <p class="body-2 hero-text slider-reveal">
+                Venez en famille et savourez la joie d'une cuisine délicieuse
+              </p>
+
+              <a href="#menu" class="btn btn-primary slider-reveal">
+                <span class="text text-1">Voir Notre Menu</span>
+                <span class="text text-2" aria-hidden="true"
+                  >Voir Notre Menu</span
+                >
+              </a>
+            </li>
+
+            <li class="slider-item" data-hero-slider-item>
+              <div class="slider-bg">
+                <img
+                  src="./assets/images/hero-slider-2.jpg"
+                  width="1880"
+                  height="950"
+                  alt=""
+                  class="img-cover"
+                />
+              </div>
+
+              <p class="label-2 section-subtitle slider-reveal">
+                expérience délicieuse
+              </p>
+
+              <h1 class="display-1 hero-title slider-reveal">
+                Des saveurs inspirées <br />
+                par les saisons
+              </h1>
+
+              <p class="body-2 hero-text slider-reveal">
+                Venez en famille et savourez la joie d'une cuisine délicieuse
+              </p>
+
+              <a href="#menu" class="btn btn-primary slider-reveal">
+                <span class="text text-1">Voir Notre Menu</span>
+                <span class="text text-2" aria-hidden="true"
+                  >Voir Notre Menu</span
+                >
+              </a>
+            </li>
+
+            <li class="slider-item" data-hero-slider-item>
+              <div class="slider-bg">
+                <img
+                  src="./assets/images/hero-slider-3.jpg"
+                  width="1880"
+                  height="950"
+                  alt=""
+                  class="img-cover"
+                />
+              </div>
+
+              <p class="label-2 section-subtitle slider-reveal">
+                incroyable & délicieux
+              </p>
+
+              <h1 class="display-1 hero-title slider-reveal">
+                Là où chaque saveur <br />
+                raconte une histoire
+              </h1>
+
+              <p class="body-2 hero-text slider-reveal">
+                Venez en famille et savourez la joie d'une cuisine délicieuse
+              </p>
+
+              <a href="#menu" class="btn btn-primary slider-reveal">
+                <span class="text text-1">Voir Notre Menu</span>
+                <span class="text text-2" aria-hidden="true"
+                  >Voir Notre Menu</span
+                >
+              </a>
+            </li>
+          </ul>
+
+          <button
+            class="slider-btn prev"
+            aria-label="slide to previous"
+            data-prev-btn
+          >
+            <ion-icon name="chevron-back"></ion-icon>
+          </button>
+
+          <button
+            class="slider-btn next"
+            aria-label="slide to next"
+            data-next-btn
+          >
+            <ion-icon name="chevron-forward"></ion-icon>
+          </button>
+
+         
+        </section>
+
+   
+
+        <!-- 
+        - #ABOUT
+      -->
+
+       <section
+  class="section about text-center"
+  aria-labelledby="about-label"
+  id="about"
+>
+  <div class="container">
+    <div class="about-content">
+      <p class="label-2 section-subtitle" id="about-label">Notre Histoire</p>
+
+      <h2 class="headline-1 section-title">
+        Chaque Saveur Raconte une Histoire
+      </h2>
+
+      <p class="section-text">
+       Plus qu’un restaurant, Notre restaurant est un lieu de rencontre où l’on vient savourer de bons plats, rire entre amis et partager des moments mémorables.
+      </p>
+
+      <div class="contact-label">Réservez par Téléphone</div>
+
+      <a
+        href="tel:+33 74 42 48 36 8"
+        class="body-1 contact-number hover-underline"
+      >
+        +33 74 42 48 36 8
+      </a>
+
+    </div>
+
+    <figure class="about-banner">
+      <img
+        src="./assets/images/about-banner.jpg"
+        width="570"
+        height="570"
+        loading="lazy"
+        alt="bannière à propos"
+        class="w-100"
+        data-parallax-item
+        data-parallax-speed="1"
+      />
+
+      <div
+        class="abs-img abs-img-1 has-before"
+        data-parallax-item
+        data-parallax-speed="1.75"
+      >
+        <img
+          src="./assets/images/about-abs-image.jpg"
+          width="285"
+          height="285"
+          loading="lazy"
+          alt="image décorative"
+          class="w-100"
+        />
+      </div>
+
+      <div class="abs-img abs-img-2 has-before">
+        <!-- <img
+          src="./assets/images/badge-2.png"
+          width="133"
+          height="134"
+          loading="lazy"
+          alt="badge décoratif"
+        /> -->
+      </div>
+    </figure>
+
+    <img
+      src="./assets/images/shape-3.png"
+      width="197"
+      height="194"
+      loading="lazy"
+      alt="forme décorative"
+      class="shape"
+    />
+  </div>
+</section>
+
+
+
+
+        <!-- 
+        - #MENU
+      -->
+
+      
+<section class="section menu" aria-label="menu-label" id="menu">
+  <div class="container">
+
+
+    <h2 class="headline-1 section-title text-center">Plats </h2>
+
+    <ul class="grid-list">
+      <li>
+        <div class="menu-card">
+         
+
+          <div>
+          <img src="./assets/images/menu-1.jpg"  width="200px">
+
+           
+          </div>
+          <div>
+          <img src="./assets/images/menu-2.jpg"  width="200px">
+
+           
+          </div>
+          <div>
+          <img src="./assets/images/menu-3.jpg"  width="200px">
+
+           
+          </div>
+          <div>
+          <img src="./assets/images/menu-4.jpg"  width="200px">
+
+           
+          </div>
+          <div>
+          <img src="./assets/images/menu-5.jpg"  width="200px">
+
+           
+          </div>
+          <div>
+          <img src="./assets/images/menu-6.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-7.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-8.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-9.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-10.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-11.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-12.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-13.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-14.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-15.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-16.jpg"  width="200px">
+
+           
+          </div>  <div>
+          <img src="./assets/images/menu-17.jpg"  width="200px">
+
+           
+          </div>
+        </div>
+      </li>  
+
+    
+
+    
+    </ul>
+
+   
+
+    <img
+      src="./assets/images/shape-5.png"
+      width="921"
+      height="1036"
+      loading="lazy"
+      alt="forme"
+      class="shape shape-2 move-anim"
+    />
+    <img
+      src="./assets/images/shape-6.png"
+      width="343"
+      height="345"
+      loading="lazy"
+      alt="forme"
+      class="shape shape-3 move-anim"
+    />
+  </div>
+</section>
+
+      
+      </article>
+    </main>
+
+    <!-- 
+    - #FOOTER
+  -->
+    <a href="https://wa.me/+33744248368" class="whatsapp-float" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="whatsapp-icon" alt="WhatsApp">
+</a>
+
+<footer class="footer section has-bg-image text-center">
+    <div class="container">
+
+      <div class="footer-top grid-list">
+
+  
+
+        <ul class="footer-list">
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Accueil</a>
+          </li>
+
+          <li>
+            <a href="#menu" class="label-2 footer-link hover-underline">Plats</a>
+          </li>
+
+          <li>
+            <a href="#about" class="label-2 footer-link hover-underline">À propos de nous</a>
+          </li>
+
+        
+
+        
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Facebook</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Instagram</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Twitter</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Youtube</a>
+          </li>
+
+       
+
+        </ul>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p class="copyright">
+          &copy; 2025 Retchyy. All Rights Reserved | Crafted by <a href="https://github.com/codewithsadee"
+            target="_blank" class="link">Rachid EL Khabzi</a>
+        </p>
+
+      </div>
+
+    </div>
+  </footer>
+  
+
+    <!-- 
+    - #BACK TO TOP
+  -->
+
+    <a
+      href="#top"
+      class="back-top-btn active"
+      aria-label="back to top"
+      data-back-top-btn
+    >
+      <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+    </a>
+
+    <!-- 
+    - custom js link
+  -->
+    <script src="./assets/js/script.js"></script>
+
+    <!-- 
+    - ionicon link
+  -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
